@@ -1,0 +1,127 @@
+:root {
+  --base-whiteFa: #fafafa;
+  --baseTextColor: #252b42;
+  --secondTextColor: #737373;
+  --lightTextColor: #fff;
+  --bgLightColor: #f6f6f6;
+  --OceanBlue: #17213c;
+  --btnBgColor: #e77c40;
+  --seaDeptColor: #0d5c63;
+  --homeBgColor: #17213b;
+  --borderColor: #e6e6e6;
+  --bodyColor: #f3f3f3;
+  --border-color: #e5e5e5;
+  /* --------------------------- */
+  --fontSize14: 0.875rem;
+  --fontSize20: 1.25rem;
+  --fontSize24: 1.5rem;
+  --fontSize30: 1.875rem;
+  --fontSize40: 2.5rem;
+  --fontSize58: 3.625rem;
+}
+
+html {
+  background-color: var(--bodyColor);
+}
+
+body {
+  font-family: "Montserrat";
+  font-size: 16px;
+  color: var(--baseTextColor);
+  width: 100vw;
+  margin-bottom: 100px;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+  color: var(--baseTextColor);
+}
+
+h1 {
+  font-weight: 800;
+  font-size: clamp(var(--fontSize40), 6vw, var(--fontSize58));
+  line-height: 138%;
+}
+
+h2 {
+  font-size: var(--fontSize40);
+  font-weight: 700;
+  line-height: 143%;
+  letter-spacing: 0.01em;
+}
+
+h3 {
+  font-size: var(--fontSize24);
+  font-weight: 700;
+  line-height: 133%;
+}
+
+h5 {
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 150%;
+  letter-spacing: 0.01em;
+}
+
+p {
+  font-size: var(--fontSize14);
+  font-weight: 500;
+  line-height: 143%;
+  letter-spacing: 0.01em;
+  color: var(--secondTextColor);
+}
+
+input {
+  width: 100%;
+  height: 100%;
+}
+
+.body-wrapper {
+  width: 100%;
+  max-width: 1440px;
+  margin-inline: auto;
+  overflow: hidden;
+}
+
+.container {
+  width: 100%;
+  max-width: 1076px;
+  height: auto;
+  padding-inline: 15px;
+  margin-inline: auto;
+}
+
+.section-title {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 10px;
+  max-width: 865px;
+  min-height: 107px;
+  margin-inline: auto;
+  margin-bottom: 50px;
+}
+
+.cards-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+a,
+.btn {
+  cursor: pointer;
+}
+
+/* ---== @MEDIA ==--- */
+@media (max-width: 767px) {
+  h1 {
+    font-weight: 700;
+    line-height: 142%;
+    letter-spacing: 0.16px;
+  }
+}

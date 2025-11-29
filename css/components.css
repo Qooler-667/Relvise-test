@@ -1,0 +1,195 @@
+/* ---== BURGER_BTN ==--- */
+.burger__btn-wrapper {
+  display: flex;
+  width: 30px;
+  height: 30px;
+  padding: 3px;
+  justify-content: end;
+  align-items: center;
+  border-radius: 5px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.burger__btn-wrapper:hover {
+  box-shadow: 0 0 3px rgba(0, 0, 0, 0.432);
+}
+
+.burger__btn-wrapper:active {
+  box-shadow: inset 0 0 2px rgba(0, 0, 0, 0.432);
+}
+
+.burger__btn-wrapper:active > .burger__btn,
+.burger__btn-wrapper:active > .burger__btn::after,
+.burger__btn-wrapper:active > .burger__btn::before {
+  transform: scale(0.9);
+}
+
+.burger__btn {
+  display: block;
+  width: 18px;
+  height: 3px;
+  background-color: var(--secondTextColor);
+  position: relative;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.burger__btn::after,
+.burger__btn::before {
+  content: "";
+  position: absolute;
+  right: 0;
+  height: 3px;
+  background-color: var(--secondTextColor);
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.burger__btn::before {
+  width: 24px;
+  bottom: 6px;
+}
+
+.burger__btn::after {
+  width: 12px;
+  top: 6px;
+}
+
+.burger__btn-wrapper:hover > .burger__btn,
+.burger__btn-wrapper:hover > .burger__btn::before,
+.burger__btn-wrapper:hover > .burger__btn::after {
+  background-color: var(--baseTextColor);
+}
+
+/* ---== /BURGER_BTN ==--- */
+
+/* ---== EXIT-BTN ==--- */
+.burger__exit-wrapper {
+  display: flex;
+  width: 24px;
+  height: 24px;
+  padding: 2px;
+  border-radius: 5px;
+  margin-left: auto;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 2px var(--btnBgColor);
+}
+
+.burger__exit,
+.burger__exit::after {
+  display: block;
+  width: 20px;
+  height: 3px;
+  transform: rotate(45deg);
+  background-color: var(--btnBgColor);
+}
+
+.burger__exit::after {
+  content: "";
+  transform: rotate(90deg);
+}
+
+/* ---== /EXIT-BTN ==--- */
+
+/* ---== home-btn ==--- */
+
+.home__btn {
+  width: 185px;
+  height: 48px;
+  display: inline-block;
+  padding: 10px 30px;
+  white-space: nowrap;
+  border-radius: 35px;
+  background-color: var(--btnBgColor);
+
+  font-size: var(--fontSize14);
+  font-weight: 700;
+  line-height: 200%;
+  letter-spacing: 0.16px;
+  text-align: center;
+  color: var(--lightTextColor);
+}
+
+.home__btn-mod {
+  width: 157px;
+  line-height: 185%;
+  font-size: var(--fontSize14);
+  color: var(--seaDeptColor);
+  border: 1px solid var(--seaDeptColor);
+  background-color: transparent;
+}
+
+/* ---== /home-btn ==--- */
+/* ---== form-btn ==--- */
+.form-btn {
+  width: 117px;
+  height: 58px;
+  padding: 15px 20px;
+  border: 1px solid var(--border-color);
+  border-radius: 0 5px 5px 0;
+  background-color: var(--btnBgColor);
+
+  font-size: var(--fontSize14);
+  font-weight: 400;
+  line-height: 200%;
+  letter-spacing: 0.01em;
+  color: var(--lightTextColor);
+  text-align: center;
+}
+/* ---== /form-btn ==--- */
+
+/* ---== connect-btn ==--- */
+.connect-btn {
+  width: 160px;
+  height: 44px;
+  padding: 10px 20px;
+  border-radius: 5px;
+  border: 1px solid var(--btnBgColor);
+  background-color: transparent;
+
+  font-size: var(--fontSize14);
+  font-weight: 600;
+  line-height: 171%;
+  letter-spacing: 0.01em;
+  color: var(--btnBgColor);
+}
+/* ---== /connect-btn ==--- */
+
+/* ---== footer-btn ==--- */
+.footer__btn {
+  width: 160px;
+  height: 58px;
+  padding: 15px 40px;
+  border-radius: 5px;
+  background-color: var(--btnBgColor);
+
+  font-size: var(--fontSize14);
+  font-weight: 700;
+  line-height: 200%;
+  letter-spacing: 0.01em;
+  color: var(--lightTextColor);
+}
+/* ---== /footer-btn ==--- */
+
+@media (max-width: 1023px) {
+  .home__btn-mod {
+    box-shadow: inset 0 0 35px var(--lightTextColor);
+    text-shadow: 0 0 3px var(--lightTextColor);
+  }
+}
+
+@media (max-width: 767px) {
+  .footer__btn {
+    width: 180px;
+    height: 50px;
+    padding: 10px 50px;
+  }
+}
+
+@media (max-width: 424px) {
+  .form-btn {
+    width: 155px;
+    height: 45px;
+    padding: 5px 40px;
+    border-radius: 5px;
+  }
+}
